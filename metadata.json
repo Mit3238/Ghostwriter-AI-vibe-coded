@@ -1,0 +1,5 @@
+{
+  "name": "Ghostwriter AI with images",
+  "description": "An AI-powered creative writing assistant. Upload an image to generate a story opening, enhance your own prompts, and listen to your story read aloud by an expressive AI voice. Includes a helpful chatbot for any questions.",
+  "requestFramePermissions": []
+}
